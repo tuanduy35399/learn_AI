@@ -1,0 +1,4 @@
+Xin chào đây là file mẫu
+Đây là dòng thứ 2 trong file
+Dòng thứ 3
+Dòng cuối cùng
